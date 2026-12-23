@@ -79,4 +79,4 @@ def fetch_nearby_towers(lat: float, lon: float, delta: float = 0.005):
     lon_max = round(lon + delta, 5)
     params = {
         "key": OPENCELLID_API_KEY,
-        "BBOX": f"{lat_min
+        "BBOX": f"{lat_min},{lon_min},{lat_max},{lon_max}",
